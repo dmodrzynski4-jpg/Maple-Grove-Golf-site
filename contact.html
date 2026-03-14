@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Booking — Maple Grove Golf Club</title>
+  <meta name="description" content="Book a tee time, reserve batting cage time, or reach out to the Maple Grove Golf team in Lambertville, MI." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="index.html" class="nav-logo">
+    <span class="logo-main">Maple Grove Golf</span>
+    <span class="logo-sub">Lambertville, Michigan</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="golf.html">Golf</a></li>
+    <li><a href="lessons.html">Lessons</a></li>
+    <li><a href="batting.html">Batting Cages</a></li>
+    <li><a href="rates.html">Rates</a></li>
+    <li><a href="membership.html">Memberships</a></li>
+    <li><a href="contact.html" class="nav-cta">Book a Tee Time</a></li>
+  </ul>
+  <button class="nav-hamburger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-bg" style="background-image: url('https://images.unsplash.com/photo-1530028828-25e9c265f6d1?w=1600&q=80');"></div>
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content">
+    <span class="eyebrow">Get in Touch</span>
+    <h1>Contact &amp; Booking</h1>
+  </div>
+</div>
+
+<!-- CONTACT SECTION -->
+<section class="section bg-cream">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- LEFT: INFO -->
+      <div class="reveal">
+        <span class="eyebrow text-gold" style="font-size: 0.7rem; font-weight: 600; letter-spacing: 0.3em; text-transform: uppercase; display: block; margin-bottom: 0.75rem;">Find Us</span>
+        <h2 style="color: var(--green-deep); margin-bottom: 1rem;">We'd Love to Hear From You</h2>
+        <p style="color: var(--text-mid); margin-bottom: 2.5rem;">Whether you're booking a tee time, reserving the batting cages, asking about memberships, or planning an event — our team is here to help.</p>
+
+        <div class="contact-detail">
+          <div class="contact-icon">📍</div>
+          <div>
+            <h4>Address</h4>
+            <span>6360 Secor Rd, Lambertville, MI</span>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon">📞</div>
+          <div>
+            <h4>Phone</h4>
+            <a href="tel:7348546777">734-854-6777</a>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <h4>Email</h4>
+            <a href="mailto:maplegrove27@gmail.com">maplegrove27@gmail.com</a>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon">🕐</div>
+          <div>
+            <h4>Hours</h4>
+            <span>Sunrise to Sundown · Season &amp; weather permitting</span>
+          </div>
+        </div>
+
+        <div style="background: var(--green-deep); border-radius: 4px; padding: 1.75rem; margin-top: 2.5rem; border-top: 3px solid var(--gold);">
+          <p style="font-family: 'Playfair Display', serif; font-size: 1rem; color: var(--white); margin-bottom: 0.75rem;">Quickest Way to Book</p>
+          <p style="font-size: 0.88rem; color: rgba(255,255,255,0.75); margin-bottom: 1.25rem;">For fastest tee time reservations, give us a call. We'll get you on the course right away.</p>
+          <a href="tel:7348546777" class="btn btn-primary">📞 Call 734-854-6777</a>
+        </div>
+      </div>
+
+      <!-- RIGHT: FORM -->
+      <div class="reveal reveal-delay-2">
+        <div style="background: var(--white); border-radius: 4px; padding: 2.5rem; box-shadow: var(--shadow-lg);">
+          <h3 style="color: var(--green-deep); margin-bottom: 0.5rem; font-size: 1.4rem;">Send Us a Message</h3>
+          <p style="color: var(--text-light); font-size: 0.88rem; margin-bottom: 2rem;">Fill out the form and we'll get back to you as soon as possible.</p>
+          
+          <form id="contactForm" onsubmit="handleSubmit(event)" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name</label>
+                <input type="text" id="firstName" placeholder="John" required />
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name</label>
+                <input type="text" id="lastName" placeholder="Smith" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="john@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" placeholder="(734) 555-0000" />
+            </div>
+            <div class="form-group">
+              <label for="interest">I'm Interested In</label>
+              <select id="interest">
+                <option value="">Select one...</option>
+                <option>Book a Tee Time</option>
+                <option>Golf Lessons</option>
+                <option>Batting Cage Reservation</option>
+                <option>Membership Info</option>
+                <option>Golf Outing / Event</option>
+                <option>Leagues</option>
+                <option>General Inquiry</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="date">Preferred Date (if applicable)</label>
+              <input type="date" id="date" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" placeholder="Tell us more about what you're looking for..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-dark" style="width: 100%; justify-content: center;">Send Message →</button>
+          </form>
+          <div id="formSuccess" style="display: none; background: var(--green-pale); border: 1px solid var(--green-light); border-radius: 4px; padding: 1.5rem; text-align: center; margin-top: 1rem;">
+            <p style="color: var(--green-deep); font-weight: 600;">✅ Message sent! We'll be in touch soon.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAP -->
+<section class="section-tight bg-white" style="padding-bottom: 0;">
+  <div class="container reveal">
+    <div class="section-header" style="margin-bottom: 2rem;">
+      <span class="eyebrow">Find Us</span>
+      <h2>6360 Secor Rd, Lambertville, MI</h2>
+    </div>
+    <div style="border-radius: 4px; overflow: hidden; box-shadow: var(--shadow-lg); height: 420px;">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2966.29!2d-83.624!3d41.765!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDHCsDQ1JzU0LjAiTiA4M8KwMzcnMjYuNCJX!5e0!3m2!1sen!2sus!4v1"
+        width="100%"
+        height="420"
+        style="border:0; display: block;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Maple Grove Golf Location"
+      ></iframe>
+    </div>
+  </div>
+</section>
+
+<div style="height: 4rem; background: var(--white);"></div>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <p class="logo-main">Maple Grove Golf</p>
+      <p class="logo-sub">Lambertville, MI</p>
+      <p>A family-friendly facility offering golf, batting cages, lessons, leagues, and events in Lambertville, Michigan.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Golf</h4>
+      <ul>
+        <li><a href="golf.html">18-Hole Course</a></li>
+        <li><a href="golf.html">9-Hole Par 3</a></li>
+        <li><a href="golf.html">Driving Range</a></li>
+        <li><a href="rates.html">Rates & Hours</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Activities</h4>
+      <ul>
+        <li><a href="batting.html">Batting Cages</a></li>
+        <li><a href="lessons.html">Golf Lessons</a></li>
+        <li><a href="membership.html">Memberships</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="#">6360 Secor Rd, Lambertville, MI</a></li>
+        <li><a href="tel:7348546777">734-854-6777</a></li>
+        <li><a href="mailto:maplegrove27@gmail.com">maplegrove27@gmail.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Maple Grove Golf Club. All rights reserved.</span>
+    <span>6360 Secor Rd, Lambertville, MI · <a href="tel:7348546777">734-854-6777</a></span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+function handleSubmit(e) {
+  e.preventDefault();
+  document.getElementById('contactForm').style.display = 'none';
+  document.getElementById('formSuccess').style.display = 'block';
+}
+</script>
+</body>
+</html>
